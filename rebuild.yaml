@@ -1,0 +1,75 @@
+schemaVersion: loj-rebuild/v1alpha1
+record:
+  id: 19950308-law-22
+legacy:
+  repository: https://github.com/law-of-japan/19950308-law-22
+  frozenAt: c0d7ca0e855acb512b643a969e716abf35a13cab
+sourceChecks:
+- source: src-kanpo-19950308
+  glyphPreservation: preserved
+  evidence:
+  - source: src-kanpo-19950308
+    locator: 7頁
+  note: 2026-12-05に図書館で印刷・スキャンした頁（祝日法リポジトリで保存したもの）を閲覧。7頁の法律欄に、公布文から附則・副署まで本法の全文がある。網点の印刷で、項番号の幅と「祝」の字体は確定できない（字体注記）。御署名原本とは照合していない。
+mappings:
+- commit: 82a83281770735d5f34a6dc90b29bdd7843325ea
+  revisions: []
+  verification:
+    state: confirmed
+    reason: リポジトリ作成時のcommitで、README.mdだけを含み本文を含まない
+- commit: c0d7ca0e855acb512b643a969e716abf35a13cab
+  revisions:
+  - 74s4g87e
+  verification:
+    state: unverified
+    reason: 旧masterの先端（凍結点）。制定時の本文を記入したcommit。原典と旧本文の全文・全字体の完全照合は未了
+pending: []
+differences:
+- revision: 74s4g87e
+  class: structure
+  node: 19950308-law-22/main
+  note: 旧本文は本則の前に題名「国民の祝日に関する法律の一部を改正する法律」の見出しを置いている。題名は版パッケージのlaw.yamlに書き、本文に見出しとして置かない
+  legacy:
+    commit: c0d7ca0e855acb512b643a969e716abf35a13cab
+    path: article.md
+  evidence:
+  - source: src-kanpo-19950308
+    locator: 7頁 題名
+  verification:
+    state: confirmed
+- revision: 74s4g87e
+  class: structure
+  node: 19950308-law-22/main/paragraph/1
+  note: 旧本文は被改正法の名称に祝日法のリポジトリへのリンクを付けている。原典にないリンクは版に入れない
+  legacy:
+    commit: c0d7ca0e855acb512b643a969e716abf35a13cab
+    path: article.md
+  evidence:
+  - source: src-kanpo-19950308
+    locator: 7頁
+  verification:
+    state: confirmed
+- revision: 74s4g87e
+  class: structure
+  node: 19950308-law-22/main/paragraph/1/amendment/1
+  note: 旧本文は改める・加える表の行を、改正内容として区別せず、名称・日付・趣旨を全角空白で区切った箇条書きの一行で書いている
+  legacy:
+    commit: c0d7ca0e855acb512b643a969e716abf35a13cab
+    path: article.md
+  evidence:
+  - source: src-kanpo-19950308
+    locator: 7頁
+  verification:
+    state: confirmed
+- revision: 74s4g87e
+  class: structure
+  node: 19950308-law-22/supplement/original
+  note: 旧本文は附則の前に題名の見出しを置き、附則の見出しを「附　則（平成七年三月八日法律第二十二号）」として法令番号を加えている。原典の見出しは「附　則」だけ
+  legacy:
+    commit: c0d7ca0e855acb512b643a969e716abf35a13cab
+    path: supplementary_provision.md
+  evidence:
+  - source: src-kanpo-19950308
+    locator: 7頁 附則
+  verification:
+    state: confirmed
